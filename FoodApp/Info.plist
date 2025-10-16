@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Privacy - Location When In Use Usage Description
+Privacy-Location When In Use Usage Description</key>
+	<string>This app needs your location to show nearby food places.
+This app needs your location to show nearby food places.</string>
+	<key>CFBundleIdentifier</key>
+	<string>&lt;key&gt;NSAppTransportSecurity&lt;/key&gt;
+&lt;dict&gt;
+    &lt;key&gt;NSAllowsArbitraryLoads&lt;/key&gt;
+    &lt;true/&gt;
+&lt;/dict&gt;</string>
+	<key>CFBundleExecutable</key>
+	<string>&lt;key&gt;NSAllowsArbitraryLoads&lt;/key&gt;</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>&lt;key&gt;NSAppTransportSecurity&lt;/key&gt;</string>
+	<key>LSApplicationCategoryType</key>
+	<string>&lt;key&gt;CFBundleDisplayName&lt;/key&gt;</string>
+	<key>CFBundleName</key>
+	<string>&lt;string&gt;Food App&lt;/string&gt;</string>
+</dict>
+</plist>
